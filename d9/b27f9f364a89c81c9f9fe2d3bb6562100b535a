@@ -1,0 +1,19 @@
+.gitmodules
+  s_15afdb94dd9518::t_117cb72993e014 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d9b27f9f364a89c81c9f9fe2d3bb6562100b535a",
+  "prompts": {},
+  "sessions": {
+    "s_15afdb94dd9518": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f6279bca-7552-41e6-933a-fb219374390c",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "AyushKaul <ayushk.kaul3@gmail.com>"
+    }
+  }
+}
